@@ -33,6 +33,8 @@ dependencies {
 
     testImplementation group: 'org.spockframework', name: 'spock-core', version: '2.3-groovy-4.0'
     testImplementation group: 'org.junit.jupiter', name: 'junit-jupiter-api', version: '5.13.4'
+
+    testRuntimeOnly group: 'org.junit.platform', name: 'junit-platform-launcher'
 }
 
 java {
@@ -44,5 +46,16 @@ tasks.withType(Test) {
     useJUnitPlatform()
 }
 
-apply from: 'https://raw.githubusercontent.com/devatherock/gradle-includes/master/publish.gradle'
-apply from: 'https://raw.githubusercontent.com/devatherock/gradle-includes/master/checks.gradle'
+apply from: "${getPropertyValue('gradle.includes.location', 'https://raw.githubusercontent.com/devatherock/gradle-includes/master')}/publish.gradle"
+apply from: "${getPropertyValue('gradle.includes.location', 'https://raw.githubusercontent.com/devatherock/gradle-includes/master')}/checks.gradle"
+
+/**
+ * Fetches the value of a gradle property
+ *
+ * @param propertyName
+ * @param propertyValueDefault
+ * @return the property value
+ */
+String getPropertyValue(String propertyName, String propertyValueDefault = null) {
+    return project.hasProperty(propertyName) ? project[propertyName] : propertyValueDefault
+}
