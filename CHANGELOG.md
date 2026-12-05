@@ -19,6 +19,7 @@
 - fix(deps): update dependency org.junit.jupiter:junit-jupiter-api to v5.13.4
 - chore(deps): update gradle to v9
 - chore(deps): update cimg/openjdk docker tag to v17.0.21
+- fix(deps): update dependency org.projectlombok:lombok to v1.18.48
 
 ### Removed
 - Dependency check plugin
