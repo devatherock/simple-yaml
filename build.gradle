@@ -24,7 +24,7 @@ ext {
 }
 
 dependencies {
-    def lombokVersion = '1.18.38'
+    def lombokVersion = '1.18.48'
 
     annotationProcessor group: 'org.projectlombok', name: 'lombok', version: lombokVersion
     compileOnly group: 'org.projectlombok', name: 'lombok', version: lombokVersion
