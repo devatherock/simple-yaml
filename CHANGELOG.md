@@ -21,6 +21,7 @@
 - chore(deps): update cimg/openjdk docker tag to v17.0.21
 - fix(deps): update dependency org.projectlombok:lombok to v1.18.48
 - chore(deps): update plugin org.sonarqube to v6.3.1.5724
+- fix(deps): update dependency org.junit.jupiter:junit-jupiter-api to v5.14.5
 
 ### Removed
 - Dependency check plugin
