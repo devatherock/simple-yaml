@@ -22,6 +22,7 @@
 - fix(deps): update dependency org.projectlombok:lombok to v1.18.48
 - chore(deps): update plugin org.sonarqube to v6.3.1.5724
 - fix(deps): update dependency org.junit.jupiter:junit-jupiter-api to v5.14.5
+- fix(deps): update dependency org.spockframework:spock-core to v2.5-groovy-6.0
 
 ### Removed
 - Dependency check plugin
