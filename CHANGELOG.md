@@ -7,7 +7,6 @@
 ### Changed
 - Configure Renovate
 - feat: Updated changelog updater user
-- fix(deps): update dependency org.spockframework:spock-core to v2.3-groovy-4.0
 - Configure Mend Bolt for GitHub
 - chore(deps): update plugin io.github.gradle-nexus.publish-plugin to v2
 - chore(deps): update cimg/openjdk docker tag to v17.0.11
@@ -22,6 +21,7 @@
 - fix(deps): update dependency org.projectlombok:lombok to v1.18.48
 - chore(deps): update plugin org.sonarqube to v6.3.1.5724
 - fix(deps): update dependency org.junit.jupiter:junit-jupiter-api to v5.14.5
+- fix(deps): update dependency org.spockframework:spock-core to v2.5-groovy-4.0
 
 ### Removed
 - Dependency check plugin
