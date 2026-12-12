@@ -22,6 +22,7 @@
 - chore(deps): update plugin org.sonarqube to v6.3.1.5724
 - fix(deps): update dependency org.junit.jupiter:junit-jupiter-api to v5.14.5
 - fix(deps): update dependency org.spockframework:spock-core to v2.5-groovy-4.0
+- chore(deps): update gradle to v9.9.4
 
 ### Removed
 - Dependency check plugin
